@@ -27,12 +27,12 @@ such as bariatric surgery.
 
 ### 2. Admission Type by Medical Condition
 Arthritis had the highest emergency admissions at approximately 3,000 
-patients — a surprising finding given it is typically considered a chronic 
+patients, a surprising finding given it is typically considered a chronic 
 manageable condition. Obesity followed closely as the second highest.
 
 ### 3. Recovery Days by Medical Condition
 Asthma patients had the longest average recovery time at approximately 
-16 days — counterintuitive given that asthma is often managed effectively 
+16 days, counterintuitive given that asthma is often managed effectively 
 with medication. This suggests more severe cases are driving inpatient stays.
 
 ### 4. Age Distribution by Medical Condition
@@ -47,10 +47,10 @@ complex and costly medical conditions.
 
 ## Key Insight
 Surface-level data can be misleading without clinical context. Surprising 
-findings — like arthritis leading emergency admissions or asthma having 
-the longest recovery — highlight the importance of domain knowledge when 
+findings like arthritis leading emergency admissions or asthma having 
+the longest recovery highlight the importance of domain knowledge when 
 interpreting healthcare analytics. Numbers alone don't tell the full story.
 
 ## Author
-Chris Frank — MSc IT & Data Analytics, University of the West of Scotland  
+Chris Frank, MSc IT & Data Analytics, University of the West of Scotland  
 github.com/cf1021
